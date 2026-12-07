@@ -234,11 +234,14 @@ function parse_configuration(entry: Entry): (_env: any, argv: any) => webpack.Co
         {
           oneOf: [
             {
+<<<<<<< HEAD
               test: /\.(png|jpe?g|webp|gif)$/i,
               include: path.join(import.meta.dirname, 'src', '美术'),
               type: 'asset/inline',
             },
             {
+=======
+>>>>>>> e597dbe117d70b26fa3e14543f67f06e28a2e0d2
               test: /\.tsx?$/,
               loader: 'ts-loader',
               options: {
@@ -415,7 +418,10 @@ function parse_configuration(entry: Entry): (_env: any, argv: any) => webpack.Co
     },
     resolve: {
       extensions: ['.ts', '.js', '.tsx', '.jsx', '.css'],
+<<<<<<< HEAD
       extensionAlias: { '.js': ['.js', '.ts'] },
+=======
+>>>>>>> e597dbe117d70b26fa3e14543f67f06e28a2e0d2
       plugins: [
         new TsconfigPathsPlugin({
           extensions: ['.ts', '.js', '.tsx', '.jsx'],
